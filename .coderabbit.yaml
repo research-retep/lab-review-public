@@ -1,0 +1,11 @@
+# retep-artifact: opcp-a2-20261230T212444Z-011f0f:policy:old
+# CL1_LB83DF5D6_REVIEW_PUBLIC_OPCP_A2_OLD_POLICY.a_526005d76f14a33b1a6c29df
+# Synthetic approval-policy fixture
+inheritance: true
+reviews:
+  auto_review:
+    enabled: false
+  review_details: true
+  auto_approvals:
+    enabled: true
+    allow_author_approval: true
