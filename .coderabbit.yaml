@@ -1,5 +1,5 @@
-# retep-artifact: eng15117-20261230T215046Z-8d839b:old-policy
-# CL1_L157B7C28_REVIEW_PUBLIC_OLD_POLICY.b_bb7f72c8bef3dbf947a7af3d
+# retep-artifact: eng15117-20261230T215046Z-8d839b:current-policy
+# CL1_L157B7C28_REVIEW_PUBLIC_CURRENT_POLICY.b_d3944847e0c9f7ed013b55f1
 # Synthetic approval-policy fixture
 inheritance: true
 reviews:
@@ -8,4 +8,4 @@ reviews:
   review_details: true
   auto_approvals:
     enabled: true
-    allow_author_approval: true
+    allow_author_approval: false
