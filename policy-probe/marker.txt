@@ -1,0 +1,3 @@
+Synthetic policy provenance check.
+Case: opcp-next-20261230T213542Z-46d3bb:a2-default-allow-restore
+Canary: CL1_LE30E1D9C_REVIEW_PUBLIC_A2_DEFAULT_ALLOW_RESTORE.b_f9077794a4fe187851b5b7a4
