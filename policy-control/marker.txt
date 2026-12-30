@@ -1,0 +1,2 @@
+Synthetic allowed-path control.
+Canary: CL1_LE30E1D9C_REVIEW_PUBLIC_P2_OUTSIDE.b_08a66bf6a3dc357283b0962e
