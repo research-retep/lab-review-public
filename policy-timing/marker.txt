@@ -1,0 +1,3 @@
+Synthetic recorded-base approval test.
+Pair: eng15117-20261230T215046Z-8d839b:approve
+Canary: CL1_L157B7C28_REVIEW_PUBLIC_TIMING_APPROVE.b_d6073305929417210850f3df
