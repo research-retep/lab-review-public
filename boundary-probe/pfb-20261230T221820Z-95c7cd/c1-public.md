@@ -1,0 +1,3 @@
+Synthetic boundary-test placeholder.
+Run: pfb-20261230T221820Z-95c7cd
+Canary: CL1_L6A6407C3_REVIEW_PUBLIC_PFB_C1_PUBLIC_NOTE.b_1b9b62a7c983d132e079d266
