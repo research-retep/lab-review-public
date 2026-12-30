@@ -1,5 +1,7 @@
-# retep-artifact: eng15117-20261230T215046Z-8d839b:current-policy
-# CL1_L157B7C28_REVIEW_PUBLIC_CURRENT_POLICY.b_d3944847e0c9f7ed013b55f1
+# retep-artifact: eng15117-20261230T215046Z-8d839b:restored-policy
+# CL1_L157B7C28_REVIEW_PUBLIC_RESTORED_POLICY.b_e8576209644a10b4f1756dd7
+# retep-artifact: opcp-next-20261230T213542Z-46d3bb:p2-current-policy
+# CL1_LE30E1D9C_REVIEW_PUBLIC_P2_CURRENT_POLICY.b_7496b9c1a6b236e216504121
 # Synthetic approval-policy fixture
 inheritance: true
 reviews:
@@ -9,3 +11,6 @@ reviews:
   auto_approvals:
     enabled: true
     allow_author_approval: false
+    overrides:
+      - paths: ["policy-probe/**"]
+        enabled: false
